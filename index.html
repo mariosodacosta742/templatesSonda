@@ -1,0 +1,677 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Generador Profesional Mesa de Ayuda TI</title>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+<style>
+
+:root{
+  --primary:#2563eb;
+  --primary-dark:#1d4ed8;
+  --success:#16a34a;
+  --success-dark:#15803d;
+  --dark:#111827;
+  --gray:#6b7280;
+  --light:#f3f4f6;
+  --border:#d1d5db;
+  --white:#ffffff;
+  --danger:#dc2626;
+}
+
+*{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+}
+
+body{
+  font-family:'Inter',sans-serif;
+  background:linear-gradient(135deg,#eef2ff,#f8fafc);
+  min-height:100vh;
+  padding:30px;
+  color:var(--dark);
+}
+
+.container{
+  max-width:1200px;
+  margin:auto;
+  background:var(--white);
+  border-radius:20px;
+  overflow:hidden;
+  box-shadow:0 10px 35px rgba(0,0,0,0.08);
+}
+
+.header{
+  background:linear-gradient(135deg,var(--primary),#4f46e5);
+  color:white;
+  padding:30px;
+}
+
+.header h1{
+  font-size:32px;
+  margin-bottom:10px;
+}
+
+.header p{
+  opacity:0.9;
+}
+
+.badge{
+  display:inline-block;
+  padding:6px 14px;
+  border-radius:999px;
+  background:rgba(255,255,255,0.15);
+  font-size:13px;
+  margin-top:12px;
+}
+
+.content{
+  padding:30px;
+}
+
+.grid{
+  display:grid;
+  grid-template-columns:repeat(2,1fr);
+  gap:20px;
+}
+
+.card{
+  background:#f9fafb;
+  border:1px solid #e5e7eb;
+  border-radius:14px;
+  padding:18px;
+}
+
+.full{
+  grid-column:1/-1;
+}
+
+label{
+  display:block;
+  margin-bottom:8px;
+  font-weight:600;
+}
+
+input,
+select,
+textarea{
+  width:100%;
+  padding:12px;
+  border:1px solid var(--border);
+  border-radius:10px;
+  outline:none;
+  font-size:14px;
+  transition:0.3s;
+}
+
+input:focus,
+select:focus,
+textarea:focus{
+  border-color:var(--primary);
+  box-shadow:0 0 0 4px rgba(37,99,235,0.15);
+}
+
+textarea{
+  min-height:260px;
+  resize:vertical;
+}
+
+.buttons{
+  display:flex;
+  flex-wrap:wrap;
+  gap:15px;
+}
+
+button{
+  flex:1;
+  min-width:200px;
+  border:none;
+  border-radius:12px;
+  padding:14px;
+  color:white;
+  font-weight:600;
+  cursor:pointer;
+  transition:0.3s;
+  font-size:15px;
+}
+
+.btn-primary{
+  background:var(--primary);
+}
+
+.btn-primary:hover{
+  background:var(--primary-dark);
+}
+
+.btn-dark{
+  background:var(--dark);
+}
+
+.btn-dark:hover{
+  opacity:0.9;
+}
+
+.btn-success{
+  background:var(--success);
+}
+
+.btn-success:hover{
+  background:var(--success-dark);
+}
+
+.hidden{
+  display:none;
+}
+
+.counter{
+  text-align:right;
+  font-size:12px;
+  color:var(--gray);
+  margin-bottom:10px;
+}
+
+.footer{
+  text-align:center;
+  padding:20px;
+  font-size:13px;
+  color:var(--gray);
+  border-top:1px solid #e5e7eb;
+}
+
+@media(max-width:900px){
+
+  .grid{
+    grid-template-columns:1fr;
+  }
+
+  .buttons{
+    flex-direction:column;
+  }
+
+}
+
+</style>
+</head>
+
+<body>
+
+<div class="container">
+
+<div class="header">
+
+<h1>🛠 Generador Profesional Mesa de Ayuda TI</h1>
+
+<p>
+Conceptos técnicos • Cierres de caso • Soporte TI • Formato corporativo
+</p>
+
+<div class="badge">
+Responsive • Profesional • Automatizado
+</div>
+
+</div>
+
+<div class="content">
+
+<div class="grid">
+
+<div class="card">
+
+<label>Tipo de atención</label>
+
+<select id="tipo">
+
+<option value="">Seleccione</option>
+
+<option value="perfilamiento">Perfilamiento de equipo</option>
+<option value="borrado">Borrado seguro</option>
+<option value="mantenimiento">Mantenimiento preventivo</option>
+<option value="software">Instalación de software</option>
+<option value="teams">Soporte Microsoft Teams</option>
+<option value="docker_update">Actualización Docker</option>
+<option value="monitor">Revisión de monitor</option>
+<option value="impresora">Soporte impresora</option>
+<option value="red">Conectividad / Red</option>
+<option value="bateria_descarga">Batería descargándose rápido</option>
+<option value="monitor_apaga">Monitor se apaga</option>
+<option value="lineas_verdes">Monitor con líneas verdes</option>
+<option value="chrome">Error instalación Chrome</option>
+<option value="vpn">Configuración VPN</option>
+<option value="bios">Configuración BIOS</option>
+<option value="drivers">Actualización drivers</option>
+<option value="cargador">Cambio cargador</option>
+<option value="no_boot">Pantalla azul / No inicia</option>
+<option value="correo">Problema correo Outlook</option>
+<option value="wifi">Problema WiFi</option>
+<option value="pantalla_negra">Pantalla negra</option>
+<option value="office">Instalación Office</option>
+<option value="disco">Disco lleno</option>
+<option value="encendido">Equipo no enciende</option>
+
+</select>
+
+</div>
+
+<div class="card">
+
+<label>Prioridad</label>
+
+<select id="prioridad">
+<option>Baja</option>
+<option>Media</option>
+<option>Alta</option>
+<option>Crítica</option>
+</select>
+
+</div>
+
+<div class="card">
+
+<label>Usuario</label>
+
+<input type="text" id="usuario" placeholder="Nombre usuario">
+
+</div>
+
+<div class="card">
+
+<label>Placa / Activo</label>
+
+<input type="text" id="placa" placeholder="Ej: 211330">
+
+</div>
+
+<div class="card">
+
+<label>Tipo de equipo</label>
+
+<select id="equipo">
+<option>Laptop</option>
+<option>Desktop</option>
+<option>Workstation</option>
+<option>Monitor</option>
+<option>Impresora</option>
+<option>Otro</option>
+</select>
+
+</div>
+
+<div class="card">
+
+<label>Software</label>
+
+<input type="text" id="software" placeholder="Ej: Teams, Office">
+
+</div>
+
+<div class="card">
+
+<label>Estado final</label>
+
+<select id="estado" onchange="mostrarConclusion()">
+<option value="funcional">Funcional</option>
+<option value="nofuncional">No funcional</option>
+</select>
+
+</div>
+
+<div class="card hidden" id="divConclusion">
+
+<label>Conclusión final</label>
+
+<select id="resultadoFinal">
+<option value="garantia">Escalar por garantía</option>
+<option value="cotizacion">Pendiente cotización</option>
+</select>
+
+</div>
+
+<div class="card full">
+
+<label>Observaciones adicionales</label>
+
+<textarea id="obs"></textarea>
+
+</div>
+
+<div class="full buttons">
+
+<button class="btn-primary" onclick="generarCierre()">
+📄 Generar Cierre
+</button>
+
+<button class="btn-dark" onclick="generarConcepto()">
+🧾 Generar Concepto Técnico
+</button>
+
+<button class="btn-success" onclick="copiarTexto()">
+✔ Copiar Texto
+</button>
+
+</div>
+
+<div class="card full">
+
+<div class="counter" id="contador">
+0 caracteres
+</div>
+
+<label>Resultado generado</label>
+
+<textarea id="resultado" onkeyup="contarCaracteres()"></textarea>
+
+</div>
+
+</div>
+
+</div>
+
+<div class="footer">
+Generador Profesional Mesa de Ayuda TI
+</div>
+
+</div>
+
+<script>
+
+function mostrarConclusion(){
+
+  const estado = document.getElementById("estado").value;
+
+  document.getElementById("divConclusion")
+    .classList.toggle("hidden", estado !== "nofuncional");
+
+}
+
+function obtenerDatos(){
+
+  return{
+
+    tipo:document.getElementById("tipo").value,
+    prioridad:document.getElementById("prioridad").value,
+    usuario:document.getElementById("usuario").value || "Usuario",
+    placa:document.getElementById("placa").value || "N/A",
+    equipo:document.getElementById("equipo").value,
+    software:document.getElementById("software").value,
+    estado:document.getElementById("estado").value,
+    resultadoFinal:document.getElementById("resultadoFinal").value,
+    obs:document.getElementById("obs").value,
+    fecha:new Date().toLocaleDateString()
+
+  };
+
+}
+
+function generarCierre(){
+
+  const d = obtenerDatos();
+
+  let texto = "";
+
+  texto += `CIERRE DE CASO\n\n`;
+
+  texto += `Fecha de atención: ${d.fecha}\n`;
+  texto += `Prioridad: ${d.prioridad}\n`;
+  texto += `Usuario: ${d.usuario}\n`;
+  texto += `Equipo: ${d.equipo}\n`;
+  texto += `Placa / Activo: ${d.placa}\n\n`;
+
+  switch(d.tipo){
+
+    case "perfilamiento":
+      texto += `Se realiza perfilamiento del equipo validando estado físico, componentes y funcionamiento general.\n\n`;
+    break;
+
+    case "borrado":
+      texto += `Se realiza procedimiento de borrado seguro de la información del equipo, garantizando la eliminación de datos conforme a lineamientos de seguridad establecidos.\n\n`;
+    break;
+
+    case "mantenimiento":
+      texto += `Se realiza mantenimiento preventivo y limpieza física general del equipo.\n\n`;
+    break;
+
+    case "software":
+      texto += `Se realiza instalación y configuración del software ${d.software}.\n\n`;
+    break;
+
+    case "teams":
+      texto += `Se realiza reinstalación y configuración de Microsoft Teams validando correcto funcionamiento.\n\n`;
+    break;
+
+    case "docker_update":
+      texto += `Se realiza actualización de Docker Desktop y validación de servicios asociados.\n\n`;
+    break;
+
+    case "monitor":
+      texto += `Se realiza validación de monitor y pruebas funcionales de imagen.\n\n`;
+    break;
+
+    case "bateria_descarga":
+      texto += `Se realiza validación de batería debido a comportamiento irregular en la autonomía del equipo.\n\n`;
+    break;
+
+    case "monitor_apaga":
+      texto += `Se valida monitor reportado por apagado intermitente realizando pruebas de energía y cableado.\n\n`;
+    break;
+
+    case "lineas_verdes":
+      texto += `Se valida monitor que presenta líneas verdes evidenciando posible falla física del panel visual.\n\n`;
+    break;
+
+    case "chrome":
+      texto += `Se realiza diagnóstico y validación de error durante instalación de Google Chrome.\n\n`;
+    break;
+
+    case "vpn":
+      texto += `Se realiza configuración y validación de conexión VPN corporativa.\n\n`;
+    break;
+
+    case "bios":
+      texto += `Se realiza validación y configuración de parámetros BIOS/UEFI.\n\n`;
+    break;
+
+    case "drivers":
+      texto += `Se realiza actualización de controladores del sistema operativo.\n\n`;
+    break;
+
+    case "cargador":
+      texto += `Se realizan pruebas eléctricas y validación de cargador del equipo.\n\n`;
+    break;
+
+    case "no_boot":
+      texto += `Se realiza diagnóstico de arranque y validación del sistema operativo.\n\n`;
+    break;
+
+    case "correo":
+      texto += `Se realiza configuración y validación de correo Outlook corporativo.\n\n`;
+    break;
+
+    case "wifi":
+      texto += `Se realiza diagnóstico de conectividad inalámbrica y validación de red.\n\n`;
+    break;
+
+    case "pantalla_negra":
+      texto += `Se realiza diagnóstico de equipo con pantalla negra validando video y memoria RAM.\n\n`;
+    break;
+
+    case "office":
+      texto += `Se realiza instalación y activación de Microsoft Office.\n\n`;
+    break;
+
+    case "disco":
+      texto += `Se realiza liberación de espacio y limpieza de almacenamiento del equipo.\n\n`;
+    break;
+
+    case "encendido":
+      texto += `Se realiza diagnóstico de equipo que no enciende validando batería y alimentación eléctrica.\n\n`;
+    break;
+
+    default:
+      texto += `Se realiza validación técnica general del incidente reportado.\n\n`;
+
+  }
+
+  texto += `VALIDACIONES REALIZADAS:\n`;
+  texto += `- Se ejecutan pruebas funcionales posteriores a la intervención.\n`;
+  texto += `- Se valida funcionamiento con el usuario final.\n`;
+  texto += `- Se brinda acompañamiento técnico correspondiente.\n\n`;
+
+  if(d.estado === "funcional"){
+
+    texto += `RESULTADO FINAL:\n`;
+    texto += `El equipo queda funcionando correctamente luego de las actividades realizadas.\n`;
+    texto += `El usuario confirma conformidad y autoriza cierre del caso.\n`;
+
+  }else{
+
+    texto += `RESULTADO FINAL:\n`;
+
+    if(d.resultadoFinal === "garantia"){
+
+      texto += `El equipo presenta fallas que requieren validación por garantía.\n`;
+
+    }else{
+
+      texto += `El equipo presenta fallas que requieren cotización y aprobación.\n`;
+
+    }
+
+  }
+
+  texto += `\nEVIDENCIAS:\n`;
+  texto += `- Se adjuntan evidencias fotográficas y/o capturas de validación.\n`;
+
+  texto += `\nLa atención se realiza bajo lineamientos corporativos establecidos para soporte técnico.\n`;
+
+  if(d.obs.trim() !== ""){
+
+    texto += `\nOBSERVACIONES:\n${d.obs}`;
+
+  }
+
+  document.getElementById("resultado").value = texto;
+
+  contarCaracteres();
+
+}
+
+function generarConcepto(){
+
+  const d = obtenerDatos();
+
+  let texto = "";
+
+  texto += `CONCEPTO TÉCNICO\n\n`;
+
+  texto += `ACTIVIDADES DESARROLLADAS:\n`;
+  texto += `- Recepción y validación inicial del equipo.\n`;
+  texto += `- Diagnóstico técnico del incidente reportado.\n`;
+  texto += `- Ejecución de pruebas funcionales.\n\n`;
+
+  texto += `ALCANCE:\n`;
+  texto += `Se realiza intervención técnica sobre el equipo ${d.equipo} identificado con placa ${d.placa}.\n\n`;
+
+  texto += `DESCRIPCIÓN TÉCNICA:\n`;
+
+  switch(d.tipo){
+
+    case "borrado":
+      texto += `Se ejecuta procedimiento de borrado seguro de la información almacenada en el dispositivo validando correcta eliminación de datos.\n\n`;
+    break;
+
+    case "teams":
+      texto += `Se realiza reinstalación y configuración de Microsoft Teams validando autenticación y funcionamiento.\n\n`;
+    break;
+
+    case "lineas_verdes":
+      texto += `Se evidencia comportamiento irregular de imagen asociado a falla física del panel visual.\n\n`;
+    break;
+
+    case "monitor_apaga":
+      texto += `Se realizan pruebas de energía y cableado debido a apagado intermitente del monitor.\n\n`;
+    break;
+
+    default:
+      texto += `Se ejecutan procedimientos técnicos orientados a solucionar el incidente reportado.\n\n`;
+
+  }
+
+  texto += `ESTADO FINAL:\n`;
+
+  if(d.estado === "funcional"){
+
+    texto += `El equipo queda funcional y operativo luego de las actividades realizadas.\n\n`;
+
+  }else{
+
+    texto += `El equipo no queda operativo posterior a las validaciones técnicas.\n\n`;
+
+  }
+
+  texto += `RECOMENDACIONES TÉCNICAS:\n`;
+
+  if(d.estado === "funcional"){
+
+    texto += `- Mantener buenas prácticas de uso.\n`;
+    texto += `- Realizar mantenimientos preventivos periódicos.\n`;
+
+  }else{
+
+    texto += `- Escalar caso para revisión avanzada.\n`;
+
+    if(d.resultadoFinal === "garantia"){
+
+      texto += `- Validar proceso de garantía.\n`;
+
+    }else{
+
+      texto += `- Generar cotización correspondiente.\n`;
+
+    }
+
+  }
+
+  if(d.obs.trim() !== ""){
+
+    texto += `\nOBSERVACIONES:\n${d.obs}`;
+
+  }
+
+  document.getElementById("resultado").value = texto;
+
+  contarCaracteres();
+
+}
+
+function copiarTexto(){
+
+  const texto = document.getElementById("resultado").value;
+
+  navigator.clipboard.writeText(texto)
+  .then(()=>{
+
+    alert("Texto copiado correctamente ✔");
+
+  });
+
+}
+
+function contarCaracteres(){
+
+  const cantidad = document.getElementById("resultado").value.length;
+
+  document.getElementById("contador")
+  .innerText = `${cantidad} caracteres`;
+
+}
+
+</script>
+
+</body>
+</html>
